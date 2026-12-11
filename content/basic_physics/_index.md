@@ -1,6 +1,6 @@
 +++
 title = "Basic physics"
-weight = 16
+weight = 15
 +++
 
 ---
